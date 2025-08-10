@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Weekly Fitness Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 2rem;
+            background-color: #f4f4f4;
+        }
+        .report-container {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+            width: 50%;
+            margin: auto;
+        }
+        h1 {
+            color: #333;
+        }
+        .data {
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="report-container">
+        <h1>Weekly Fitness Report</h1>
+        <div class="data">
+            <p><strong>Calories Burned:</strong> <span th:text="${report.caloriesBurned}"></span></p>
+            <p><strong>Exercises Completed:</strong> <span th:text="${report.exercisesCompleted}"></span></p>
+            <p><strong>Progress Compared to Last Week:</strong> <span th:text="${report.progressComparison}"></span></p>
+        </div>
+    </div>
+</body>
+</html>
